@@ -36,4 +36,4 @@ Hieronder zie je dat de workflow succesvol gelopen heeft:
 
 En het eindresultaat, de gepubliceerde package:
 
-[screenshot van Packages-sectie]
+<img width="2028" height="1055" alt="image" src="https://github.com/user-attachments/assets/d8bd1d59-7d11-40fc-8b84-2288568ff00a" />
