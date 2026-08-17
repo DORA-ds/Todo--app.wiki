@@ -32,7 +32,8 @@ Kort samengevat doet de workflow dit:
 
 Hieronder zie je dat de workflow succesvol gelopen heeft:
 
-[screenshot van Actions-tabblad met groen vinkje]
+<img width="2047" height="924" alt="image" src="https://github.com/user-attachments/assets/016d708f-e1d7-449f-ba91-5530b144cb49" />
+
 
 En het eindresultaat, de gepubliceerde package:
 
