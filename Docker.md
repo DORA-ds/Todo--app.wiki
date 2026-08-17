@@ -25,8 +25,32 @@ Docker Desktop had ik al
          Dockerfile
 Een Dockerfile bevat instructies om een image te bouwen.
 
+Dus hieronder is  mijn eigen dockerfile, met uitleg per regel:
+
+
+
+
+FROM node:18-alpine
+WORKDIR /app
+COPY . .
+RUN npm install
+CMD ["node", "index.js"]
+EXPOSE 3000
+--------------------------------------
+
+- `FROM node:18-alpine` – start van een lichte basis-image met Node.js versie 18 erop
+- `WORKDIR /app` – maakt een map `/app` aan in de container en zet die als werkmap
+- `COPY . .` – kopieert alle bestanden van mijn project naar die werkmap in de container
+- `RUN npm install` – installeert alle dependencies die in package.json staan
+- `CMD ["node", "index.js"]` – het commando dat uitgevoerd wordt zodra de container start, in dit geval de app opstarten
+- `EXPOSE 3000` – geeft aan dat de app luistert op poort 3000
+
 
      Docker Compose
 Docker Compose laat toe om meerdere containers (bv. app + database) samen 
 op te starten via één configuratiebestand.
+
+
+
+
 
