@@ -27,7 +27,8 @@ Kort samengevat doet de workflow dit:
 3. Bouwt de image op basis van mijn dockerfile
 4. Publiceert de image naar GitHub Packages
 
-[screenshot van publish.yml]
+<img width="1026" height="785" alt="image" src="https://github.com/user-attachments/assets/041f3279-a7cd-4d91-a350-4e41e0618550" />
+
 
 Hieronder zie je dat de workflow succesvol gelopen heeft:
 
