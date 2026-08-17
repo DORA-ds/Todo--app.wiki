@@ -52,5 +52,20 @@ op te starten via één configuratiebestand.
 
 
 
+​```yaml
+version: '3.8'
+services:
+  app:
+    build: .
+    ports:
+      - "3000:3000"
+    depends_on:
+      - mongo
+  mongo:
+    image: mongo:7
+    ports:
+      - "27017:27017"
+​```
 
+Dit bestand start twee containers tegelijk: mijn applicatie (gebouwd vanaf mijn eigen dockerfile) en een MongoDB-database. De `depends_on` zorgt ervoor dat de database opstart vóór de app. Zo hoef ik niet elke container apart te starten.
 
